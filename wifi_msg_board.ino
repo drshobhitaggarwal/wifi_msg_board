@@ -11,10 +11,10 @@ WebServer server(80);
 
 // --- Configuration ---
 #define EEPROM_SIZE 128  
-const char* ssid = "ssid";         
-const char* password = "password"; 
-const char* admin_user = "admin";
-const char* admin_pass = "pass";  
+const char* ssid = "ssid";            //MODIFY         
+const char* password = "password";    //MODIFY
+const char* admin_user = "admin";     //MODIFY
+const char* admin_pass = "pass";      //MODIFY
 
 // --- Variables ---
 String currentMessage = "Welcome Dr. Shobhit";
